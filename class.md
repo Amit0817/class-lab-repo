@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Mayura
+- Certification: Meta frontend certification 
 
 ## Instructions
 Please replace the placeholders with your details:
