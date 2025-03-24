@@ -1,5 +1,5 @@
 ## Class Information
-- Name: Rebecca 
+- Name: Rebecca Liu
 - Certification: Meta frontend Developer
 
 ## Instructions
