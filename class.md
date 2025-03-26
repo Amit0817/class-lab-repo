@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Poltergeisha  
+- Certification: Ein Fuckmeister und Sexmonster Professional Specialisation  
 
 ## Instructions
 Please replace the placeholders with your details:
