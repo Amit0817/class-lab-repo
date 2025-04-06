@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: [Edward Lee]  
+- Certification: [Introduction to version control]  
 
 ## Instructions
 Please replace the placeholders with your details:
