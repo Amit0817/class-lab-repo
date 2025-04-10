@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Kelvin Gong
+- Certification: Meta Back-End developer
 
 ## Instructions
 Please replace the placeholders with your details:
