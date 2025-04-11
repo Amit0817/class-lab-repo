@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: marvel 
+- Certification: front end certification  
 
 ## Instructions
 Please replace the placeholders with your details:
