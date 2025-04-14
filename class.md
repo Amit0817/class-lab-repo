@@ -1,5 +1,5 @@
 ## Class Information
-- Name: [Your Name Here]  
+- Name: [Hua Yan]  
 - Certification: [Your Certification Name Here]  
 
 ## Instructions
