@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Damien  
+- Certification: Hou Hin Wan  
 
 ## Instructions
 Please replace the placeholders with your details:
