@@ -1,2 +1,56 @@
-This is a sample text file for practicing Git commands.
-Learners can experiment with adding, modifying, or deleting this file as needed.
+coder@ae293070d52e:~$ git clone https://github.com/Amit0817/class-lab-repo.git
+fatal: destination path 'class-lab-repo' already exists and is not an empty directory.
+coder@ae293070d52e:~$ cd class-lab-repo
+coder@ae293070d52e:~/class-lab-repo$ git diff
+coder@ae293070d52e:~/class-lab-repo$ cat example.txt
+
+Crimson
+Orange
+Blue
+Cyan
+Yellow
+Charcoal
+Khaki
+Coral
+Silver
+Fuchsia
+Purple
+Brown
+Red
+~                                                                               
+~                                                                               
+~                                                                               
+~                                                                               
+~                                                                               
+~                                                                               
+~                                                                               
+~                                                                               
+~                                                                               
+recording @q   14,3 All
+coder@ae293070d52e:~/class-lab-repo$ git diff
+coder@ae293070d52e:~/class-lab-repo$ cat example.txt
+
+Crimson
+Orange
+Blue
+Cyan
+Yellow
+Charcoal
+Khaki
+Coral
+Silver
+Fuchsia
+Purple
+Brown
+Red
+~                                                                               
+~                                                                               
+~                                                                               
+~                                                                               
+~                                                                               
+~                                                                               
+~                                                                               
+~                                                                               
+~                                                                               
+recording @q   14,3 All
+coder@ae293070d52e:~/class-lab-repo$ git 
