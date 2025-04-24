@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Albert 
+- Certification: Erick Alberto Mancillas Magdaleno  
 
 ## Instructions
 Please replace the placeholders with your details:
