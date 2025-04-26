@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Dennis Domingo 
+- Certification: Introduction to Back-End Development  
 
 ## Instructions
 Please replace the placeholders with your details:
