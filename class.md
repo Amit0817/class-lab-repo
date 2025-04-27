@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Anna  
+- Certification: 12345555 
 
 ## Instructions
 Please replace the placeholders with your details:
