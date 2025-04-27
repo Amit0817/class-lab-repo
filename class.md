@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Anton Hristov
+- Certification: Anton's Certificate  
 
 ## Instructions
 Please replace the placeholders with your details:
