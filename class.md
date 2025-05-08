@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Bhagavatula R V S S Saisree  
+- Certification: META Front End Developer  
 
 ## Instructions
 Please replace the placeholders with your details:
