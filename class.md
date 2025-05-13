@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: DeltaG8109  
+- Certification: class-lab-repo  
 
 ## Instructions
 Please replace the placeholders with your details:
