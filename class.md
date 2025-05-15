@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: [Aleksey Gelezov]  
+- Certification: [Meta Front-End Development Professional Certificate]  
 
 ## Instructions
 Please replace the placeholders with your details:
