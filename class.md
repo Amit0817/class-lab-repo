@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Ansu Konneh  
+- Certification: Google Github  
 
 ## Instructions
 Please replace the placeholders with your details:
