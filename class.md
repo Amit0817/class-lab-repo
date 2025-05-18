@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Jurgen Kruja 
+- Certification: META Froentend Developer 
 
 ## Instructions
 Please replace the placeholders with your details:
