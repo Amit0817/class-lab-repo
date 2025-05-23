@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Fenommanana
+- Certification: NOMENJANAHARY Fenomanana Valentin
 
 ## Instructions
 Please replace the placeholders with your details:
