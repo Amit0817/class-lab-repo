@@ -1,2 +1,33 @@
-This is a sample text file for practicing Git commands.
-Learners can experiment with adding, modifying, or deleting this file as needed.
+Crimson
+<<<<<<< HEAD
+range
+=======
+Orange
+Blue
+Cyan
+Yellow
+Charcoal
+Khaki
+Coral
+Silver
+Fuchsia
+Purple
+Brown
+RedCrimson
+Orange
+>>>>>>> 07aa1e9 (Updated example.txt with new colors and data)
+Blue
+Cyan
+Yellow
+Charcoal
+Khaki
+Coral
+Silver
+Fuchsia
+Purple
+Brown
+Red
+<<<<<<< HEAD
+=======
+
+>>>>>>> 07aa1e9 (Updated example.txt with new colors and data)
