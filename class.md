@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Satabarto Sarkar  
+- Certification: B.Tech  
 
 ## Instructions
 Please replace the placeholders with your details:
