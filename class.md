@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Jhon Sebastian Lopez 
+- Certification: Meta Android Developer 
 
 ## Instructions
 Please replace the placeholders with your details:
