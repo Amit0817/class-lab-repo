@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Fratea Cristian  
+- Certification: Git and GitHub  
 
 ## Instructions
 Please replace the placeholders with your details:
