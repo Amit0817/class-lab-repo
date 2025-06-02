@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Sungho Kim
+- Certification: Meta React Native Course
 
 ## Instructions
 Please replace the placeholders with your details:
