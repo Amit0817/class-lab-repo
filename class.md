@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: [Gianluca]  
+- Certification: [Back-end Web developer]  
 
 ## Instructions
 Please replace the placeholders with your details:
