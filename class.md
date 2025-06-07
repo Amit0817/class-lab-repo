@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Tala 
+- Certification: git16647  
 
 ## Instructions
 Please replace the placeholders with your details:
