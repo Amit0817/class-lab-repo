@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Gilgamerc  
+- Certification: Data and Cyber security
 
 ## Instructions
 Please replace the placeholders with your details:
