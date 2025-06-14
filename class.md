@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Advay Sharma
+- Certification: Meta front end professional certification
 
 ## Instructions
 Please replace the placeholders with your details:
