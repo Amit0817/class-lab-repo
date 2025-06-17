@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: [Lee]  
+- Certification: [Coursera Meta iOS development]  
 
 ## Instructions
 Please replace the placeholders with your details:
