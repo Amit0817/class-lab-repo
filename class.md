@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: [Botir]  
+- Certification: [Meta Frontend Developer Certification]  
 
 ## Instructions
 Please replace the placeholders with your details:
