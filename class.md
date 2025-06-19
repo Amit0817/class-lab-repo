@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Mohankumar Saraswathy 
+- Certification: Meta-Front-End-Developer-PC
 
 ## Instructions
 Please replace the placeholders with your details:
