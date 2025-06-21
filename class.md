@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: [Stephanie]  
+- Certification: [Meta backend software engineer certificate]  
 
 ## Instructions
 Please replace the placeholders with your details:
