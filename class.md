@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Liene Zegele  
+- Certification: Meta IOS Developer  
 
 ## Instructions
 Please replace the placeholders with your details:
