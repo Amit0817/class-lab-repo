@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Veljko Stefanovic  
+- Certification:   Meta Front-End Developer Specialization
 
 ## Instructions
 Please replace the placeholders with your details:
