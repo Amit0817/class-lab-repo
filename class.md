@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: [Amine]  
+- Certification: [front-end]
 
 ## Instructions
 Please replace the placeholders with your details:
