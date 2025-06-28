@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: [Bilal ahmed]  
+- Certification: [version control]
 
 ## Instructions
 Please replace the placeholders with your details:
