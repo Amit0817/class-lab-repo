@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name:Jorge  
+- Certification: Jorge Osvaldo Cerda Antilef  
 
 ## Instructions
 Please replace the placeholders with your details:
