@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Sandip K Sadhukhan  
+- Certification: Sandip K Sadhukhan  
 
 ## Instructions
 Please replace the placeholders with your details:
