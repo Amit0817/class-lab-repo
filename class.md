@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: bhuvan  
+- Certification: meta front end  
 
 ## Instructions
 Please replace the placeholders with your details:
