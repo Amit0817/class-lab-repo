@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Jav Dev
+- Certification: Fullstack dev meta 
 
 ## Instructions
 Please replace the placeholders with your details:
