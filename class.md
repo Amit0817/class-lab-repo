@@ -1,5 +1,5 @@
 ## Class Information
-- Name: Huseyn 
+- Name: Huseyn Gahramanov
 - Certification: Meta Android Developer  
 
 ## Instructions
