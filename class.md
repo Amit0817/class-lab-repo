@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: ndrw 
+- Certification: meta fullstack 
 
 ## Instructions
 Please replace the placeholders with your details:
