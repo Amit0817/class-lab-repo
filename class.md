@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Aleeza
+- Certification: Front end development 
 
 ## Instructions
 Please replace the placeholders with your details:
