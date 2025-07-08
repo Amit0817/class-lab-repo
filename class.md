@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Varun  
+- Certification: Version COntrol of Meta full stack developer course  
 
 ## Instructions
 Please replace the placeholders with your details:
