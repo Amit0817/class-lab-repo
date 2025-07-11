@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Sudhanshu Raj 
+- Certification: version control system  
 
 ## Instructions
 Please replace the placeholders with your details:
