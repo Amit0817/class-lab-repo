@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Kayla
+- Certification: Fullstack developer 
 
 ## Instructions
 Please replace the placeholders with your details:
