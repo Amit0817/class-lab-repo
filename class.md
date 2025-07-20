@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Aya Yousef  
+- Certification: ayayyousef2000
 
 ## Instructions
 Please replace the placeholders with your details:
