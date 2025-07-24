@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Arturo Calderon Mora
+- Certification: Meta Back-End Developer Professional
 
 ## Instructions
 Please replace the placeholders with your details:
