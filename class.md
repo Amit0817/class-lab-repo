@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Marie
+- Certification: Coursera Version Control Certificate  
 
 ## Instructions
 Please replace the placeholders with your details:
