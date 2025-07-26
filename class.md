@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Abhi
+- Certification: Meta Front End Develop Course
 
 ## Instructions
 Please replace the placeholders with your details:
