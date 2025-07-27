@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Coffee  
+- Certification: Backend  
 
 ## Instructions
 Please replace the placeholders with your details:
