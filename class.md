@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Muhammad Asim raza Mehsud 
+- Certification: Inter passed
 
 ## Instructions
 Please replace the placeholders with your details:
