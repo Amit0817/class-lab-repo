@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Aman Agarwal
+- Certification: meta-android-development-professional-certificate 
 
 ## Instructions
 Please replace the placeholders with your details:
