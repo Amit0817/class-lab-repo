@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: José Julián Rodríguez Méndez  
+- Certification: El mejor tomador de birras
 
 ## Instructions
 Please replace the placeholders with your details:
