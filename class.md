@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Bill Morfonidis  
+- Certification: Backend Certification 
 
 ## Instructions
 Please replace the placeholders with your details:
