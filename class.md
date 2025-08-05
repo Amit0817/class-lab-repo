@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Manoj  
+- Certification: Meta Full-Stack Developer  
 
 ## Instructions
 Please replace the placeholders with your details:
