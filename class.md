@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Talha 
+- Certification: Meta Front-End Development Specialization  
 
 ## Instructions
 Please replace the placeholders with your details:
