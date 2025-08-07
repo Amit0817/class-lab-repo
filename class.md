@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Dominik  
+- Certification: Meta Database Engineer Certification
 
 ## Instructions
 Please replace the placeholders with your details:
