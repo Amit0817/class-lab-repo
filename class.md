@@ -1,6 +1,7 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Sean
+- Location: Ottawa, Ontario Canada
+- Certification: Meta Full Stack Engineer Certification
 
 ## Instructions
 Please replace the placeholders with your details:
