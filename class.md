@@ -1,5 +1,5 @@
 ## Class Information
-- Name: Gabriel  
+- Name: Gab  
 - Certification: Meta Full-Stack Developer 
 
 ## Instructions
