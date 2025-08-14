@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Seoyeon Choi
+- Certification: Meta full stack engineering
 
 ## Instructions
 Please replace the placeholders with your details:
