@@ -1,7 +1,6 @@
 ## Class Information
 - Name: Seoyeon Choi
-- Certification: Meta full stack engineering
-
+- Certification: Meta full stack engineering course
 ## Instructions
 Please replace the placeholders with your details:
 1. Add your first name where it says `[Your Name Here]`.  
