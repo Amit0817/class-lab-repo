@@ -1,5 +1,5 @@
 ## Class Information
-- Name: [Your Name Here]  
+- Name: Hoh  
 - Certification: [Your Certification Name Here]  
 
 ## Instructions
