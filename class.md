@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Joaquin Michea 
+- Certification: Meta Back-End Developer Specialization
 
 ## Instructions
 Please replace the placeholders with your details:
