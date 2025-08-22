@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: [AliGhareeb]  
+- Certification: [Meta-Coursera Certification]  
 
 ## Instructions
 Please replace the placeholders with your details:
