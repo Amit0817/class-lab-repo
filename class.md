@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Aaditya Jain 
+- Certification: Meta Full Stack Course 
 
 ## Instructions
 Please replace the placeholders with your details:
