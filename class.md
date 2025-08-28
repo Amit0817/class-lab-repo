@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: [Dennis]  
+- Certification: [Meta Professional Certificate]  
 
 ## Instructions
 Please replace the placeholders with your details:
