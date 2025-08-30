@@ -1,5 +1,5 @@
 ## Class Information
-- Name: Kwasi  
+- Name: Kwasi Yeboah 
 - Certification: Meta Backend Developer 
 
 ## Instructions
