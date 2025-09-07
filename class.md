@@ -1,6 +1,7 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Shumail Gul  
+- Certification: Version control by meta on coursera
+  
 
 ## Instructions
 Please replace the placeholders with your details:
