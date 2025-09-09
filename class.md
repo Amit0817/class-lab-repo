@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Aayush Raj Thakur
+- Certification: Aayush Raj Thakur  
 
 ## Instructions
 Please replace the placeholders with your details:
