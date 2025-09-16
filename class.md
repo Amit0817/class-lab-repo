@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Adam 
+- Certification: Data Science Fundamentals 
 
 ## Instructions
 Please replace the placeholders with your details:
